@@ -1,0 +1,6 @@
+{
+  "name": "Lusaka Schools Directory",
+  "description": "Live Google Maps and Google Search extraction workbench for verified private primary, secondary, and combined schools across Lusaka District, Zambia, with semantic search and CSV/Markdown export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
